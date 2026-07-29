@@ -1,0 +1,35 @@
+[
+  { "page": 1, "pages": 1, "per_page": 1000, "total": 4, "sourceid": "2" },
+  [
+    {
+      "indicator": { "id": "NY.GDP.MKTP.CD", "value": "GDP (current US$)" },
+      "country": { "id": "MN", "value": "Mongolia" },
+      "countryiso3code": "MNG",
+      "date": "2023",
+      "value": 19836254000.0,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": { "id": "NY.GDP.MKTP.CD", "value": "GDP (current US$)" },
+      "country": { "id": "MN", "value": "Mongolia" },
+      "countryiso3code": "MNG",
+      "date": "2022",
+      "value": 17148000000.0,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": { "id": "NY.GDP.MKTP.CD", "value": "GDP (current US$)" },
+      "country": { "id": "MN", "value": "Mongolia" },
+      "countryiso3code": "MNG",
+      "date": "2021",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    }
+  ]
+]

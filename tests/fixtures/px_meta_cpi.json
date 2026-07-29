@@ -1,0 +1,19 @@
+{
+  "title": "Consumer price index, by group of goods and services",
+  "variables": [
+    {
+      "code": "Group",
+      "text": "Group of goods and services",
+      "values": ["01", "02"],
+      "valueTexts": ["Total", "Food and non-alcoholic beverages"],
+      "elimination": false
+    },
+    {
+      "code": "Year",
+      "text": "Year",
+      "values": ["2022", "2023", "2024"],
+      "valueTexts": ["2022", "2023", "2024"],
+      "time": true
+    }
+  ]
+}
